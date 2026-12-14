@@ -1,0 +1,7 @@
+name: ViaBackwardsZH
+version: '1.0.0'
+main: vbzh.ViaBackwardsZH
+api-version: '1.21'
+depend: [ViaVersion, ViaBackwards]
+folia-supported: true
+description: ViaBackwards 跨版本简体中文名称和文本
